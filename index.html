@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector de menú</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="js/script.js"></script>
+</head>
+<body>
+    <h1>Selector de menú</h1>
+
+    <main>
+        <section class="carta">
+            <h2>Selecciona tu comida</h2>
+            <h3>Platos principales</h3>
+            <ul id="principales"></ul>
+
+            <h3>Selecciona tu postre</h3>
+            <ul id="postres"></ul>
+
+            <h3>Selecciona tu bebida</h3>
+            <ul id="bebidas"></ul>
+
+            <button id="random" type="button">Otras opciones</button>
+        </section>
+
+        <section class="mi-menu">
+            <h2>Mi menú</h2>
+            <p id="menu-principal">Todavía no has elegido un plato principal.</p>
+            <p id="menu-postre">Todavía no has elegido un postre.</p>
+            <p id="menu-bebida">Todavía no has elegido una bebida.</p>
+            <h3 id="contador">0 / 3</h3>
+
+            <button id="register" type="button">Guardar menú</button>
+            <button id="borrar" type="button">Borrar menú</button>
+            <p id="mensaje"></p>
+        </section>
+    </main>
+</body>
+</html>
